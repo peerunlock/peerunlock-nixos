@@ -1,0 +1,45 @@
+{
+  "nodes": {
+    "nixpkgs": {
+      "locked": {
+        "lastModified": 1795761588,
+        "narHash": "sha256-lyvlcjA/bJySrgwKiEoIYFNkDJM6aOck6/9gGRm9He4=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "78cc855faf4382e44b781c23bf9f456b924ef0e2",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "78cc855faf4382e44b781c23bf9f456b924ef0e2",
+        "type": "github"
+      }
+    },
+    "releaseSrc": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1796521447,
+        "narHash": "sha256-iMEbPkbmTk/qDrHdvt3bHfEVf56fi1TchJzP6N4uark=",
+        "owner": "peerunlock",
+        "repo": "peerunlock",
+        "rev": "33156ce712742e5de07cf8ff41c32e9747255601",
+        "type": "github"
+      },
+      "original": {
+        "owner": "peerunlock",
+        "ref": "v0.1.1",
+        "repo": "peerunlock",
+        "type": "github"
+      }
+    },
+    "root": {
+      "inputs": {
+        "nixpkgs": "nixpkgs",
+        "releaseSrc": "releaseSrc"
+      }
+    }
+  },
+  "root": "root",
+  "version": 7
+}
