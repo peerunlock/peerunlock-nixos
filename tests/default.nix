@@ -41,13 +41,6 @@ assert !linux || packages.peerunlock.drvPath != packages.peerunlockd.drvPath;
 assert cargo.workspace.package.version == release.version;
 assert approved.licenses.${system} == platform.notice;
 {
-  fixtures = pkgs.runCommand "peerunlock-archive-fixtures" {
-    nativeBuildInputs = [ pkgs.python3 pkgs.unzip ];
-  } ''
-    python3 -B ${./fixtures.py} ${../install.sh}
-    touch "$out"
-  '';
-
   contents = pkgs.runCommand "peerunlock-release-contents" {
     nativeBuildInputs = [ pkgs.python3 ] ++ lib.optional linux pkgs.binutils;
   } (lib.concatMapStrings (name:

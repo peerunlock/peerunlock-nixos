@@ -1,6 +1,6 @@
 # PeerUnlock release binaries for Nix
 
-Local candidate for `peerunlock/peerunlock-nixos`. Native qualification and publication are pending. The remote examples below describe use after publication. From a locked local checkout use `.` in place of the remote flake reference.
+Local candidate for `peerunlock/peerunlock-nixos`. Native qualification of the simplified installer and publication are pending. The remote examples below describe use after publication. From a locked local checkout use `.` in place of the remote flake reference.
 
 This flake installs the official PeerUnlock **0.1.1** executables and their complete platform notices. The Linux module comes from the exact application release commit. The application repository maintains the Rust programs, protocol, NixOS integration, provisioning helpers, source packages and release artifacts. [Application release](https://github.com/peerunlock/peerunlock/releases/tag/v0.1.1)
 
@@ -72,6 +72,6 @@ For a branch-based profile entry, find its name with `nix profile list` and use 
 
 After the application release is public, verify the peeled tag commit, successful tagged publication attempt, archive manifest, five downloaded archives, executable members and platform notices. Inspect the module and its relative helpers at that commit. In one review update `release.nix`, the application tag in the raw-source input in `flake.nix` and its generated lock entry. Keep Nixpkgs refreshes separately reviewable.
 
-Run the native distribution checks on all three systems. Matching executable digests carry forward the application's release evidence within its recorded limits. Once accepted, advance distribution `main` and create an immutable distribution tag matching the application version, initially `v0.1.1`. A packaging-only repair uses a new distribution commit and keeps the same application version and published bytes. Existing version tags stay fixed. Publication uses the application project's existing archives. [Maintainer procedure](CONTRIBUTING.md)
+Verify each newly selected artifact on its native system. Carry forward applicable evidence for unchanged packaging and integration. Matching executable digests also carry forward the application's release evidence within its recorded limits. Once accepted, advance distribution `main` and create an immutable distribution tag matching the application version, initially `v0.1.1`. A packaging-only repair uses a new distribution commit and keeps the same application version and published bytes. Existing version tags stay fixed. Publication uses the application project's existing archives. [Maintainer procedure](CONTRIBUTING.md)
 
 Packaging code is available under either the MIT or Apache-2.0 license. Each installed program carries its complete upstream notice at `share/licenses/<program>/LICENSES.txt`. [MIT](LICENSE-MIT) · [Apache-2.0](LICENSE-APACHE)
