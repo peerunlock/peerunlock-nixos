@@ -1,24 +1,24 @@
 # PeerUnlock for Nix
 
-Install the official PeerUnlock client on x86_64 Linux, ARM64 Linux or Apple Silicon. Both Linux systems also provide `peerunlockd` and a NixOS module for unlocking an encrypted disk during early boot. Use the same release for the client and the booted daemon. [Upstream release](https://github.com/peerunlock/peerunlock/releases/tag/v0.1.1) · [Platform and boot limits](https://github.com/peerunlock/peerunlock/blob/v0.1.1/docs/releases/v0.1.0.md#deployment-limits)
+Install the official PeerUnlock client on x86_64 Linux, ARM64 Linux or Apple Silicon. Both Linux systems also provide `peerunlockd` and a NixOS module for unlocking an encrypted disk during early boot. Use the same release for the client and the booted daemon. [Upstream release](https://github.com/peerunlock/peerunlock/releases/tag/v0.1.2) · [Platform and boot limits](https://github.com/peerunlock/peerunlock/blob/v0.1.2/docs/releases/v0.1.0.md#deployment-limits)
 
 ## Install the client
 
 Use `nix run` for a single invocation or `nix profile add` for a persistent installation.
 
 ```sh
-nix run github:peerunlock/peerunlock-nixos/v0.1.1 -- --version
-nix profile add github:peerunlock/peerunlock-nixos/v0.1.1#peerunlock
+nix run github:peerunlock/peerunlock-nixos/v0.1.2 -- --version
+nix profile add github:peerunlock/peerunlock-nixos/v0.1.2#peerunlock
 ```
 
-To use the client in a temporary shell, run `nix shell github:peerunlock/peerunlock-nixos/v0.1.1#peerunlock`. Follow the upstream quickstart to pair your client with a server. [Client setup and first unlock](https://github.com/peerunlock/peerunlock/blob/v0.1.1/docs/guides/QUICKSTART.md)
+To use the client in a temporary shell, run `nix shell github:peerunlock/peerunlock-nixos/v0.1.2#peerunlock`. Follow the upstream quickstart to pair your client with a server. [Client setup and first unlock](https://github.com/peerunlock/peerunlock/blob/v0.1.2/docs/guides/QUICKSTART.md)
 
 ## Install with NixOS or Home Manager
 
 Add the distribution to your flake inputs and include `peerunlockDist` in the arguments to `outputs`.
 
 ```nix
-inputs.peerunlockDist.url = "github:peerunlock/peerunlock-nixos/v0.1.1";
+inputs.peerunlockDist.url = "github:peerunlock/peerunlock-nixos/v0.1.2";
 ```
 
 For a NixOS client, add this module to the host’s `modules` list.
@@ -52,7 +52,7 @@ modules = [
 ];
 ```
 
-The module selects the matching prebuilt daemon by default. You can override `boot.initrd.services.peerunlock.package` with a compatible package providing `bin/peerunlockd`. Follow the server guide to configure the disk target, provision the server identity and authorize clients. Rebuild and boot the new generation, keeping local console recovery available. [NixOS server setup](https://github.com/peerunlock/peerunlock/blob/v0.1.1/docs/guides/NIXOS.md)
+The module selects the matching prebuilt daemon by default. You can override `boot.initrd.services.peerunlock.package` with a compatible package providing `bin/peerunlockd`. Follow the server guide to configure the disk target, provision the server identity and authorize clients. Rebuild and boot the new generation, keeping local console recovery available. [NixOS server setup](https://github.com/peerunlock/peerunlock/blob/v0.1.2/docs/guides/NIXOS.md)
 
 ## Pin, update and roll back
 
