@@ -1,5 +1,8 @@
 # Adopt a PeerUnlock release
 
+This procedure is for distribution maintainers. To update an existing
+installation, see [Pin, update and roll back](README.md#pin-update-and-roll-back).
+
 1. Select a published application release. Verify the archive checksums, executable digests and platform notices against its release evidence. Reuse upstream native verification for byte-identical executables.
 2. Update the version and digests in `release.nix` and the application tag in `releaseSrc.url` in `flake.nix`.
 3. Run `nix flake lock` and review the lock diff. Confirm that the locked application revision matches the commit identified by the upstream tag.
