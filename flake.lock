@@ -19,16 +19,16 @@
     "releaseSrc": {
       "flake": false,
       "locked": {
-        "lastModified": 1796768991,
-        "narHash": "sha256-Dx5EW0oF9T2NyGqqha6ix3HOJywymloITO9EoUhIa2I=",
+        "lastModified": 1797187473,
+        "narHash": "sha256-FUzyOAbNsSY3T0983QTpKZNrwu0iOqMeIz7ATgKPeT4=",
         "owner": "peerunlock",
         "repo": "peerunlock",
-        "rev": "5524f38600ec66247f7a6ed791a87f0bb846f5e5",
+        "rev": "e9c925d0f174b000b8cb1a468eb8e7a793403c0f",
         "type": "github"
       },
       "original": {
         "owner": "peerunlock",
-        "ref": "v0.1.2",
+        "ref": "v0.1.3",
         "repo": "peerunlock",
         "type": "github"
       }

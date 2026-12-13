@@ -3,7 +3,7 @@
 
   inputs.nixpkgs.url = "github:NixOS/nixpkgs/78cc855faf4382e44b781c23bf9f456b924ef0e2";
   inputs.releaseSrc = {
-    url = "github:peerunlock/peerunlock/v0.1.2";
+    url = "github:peerunlock/peerunlock/v0.1.3";
     flake = false;
   };
 
